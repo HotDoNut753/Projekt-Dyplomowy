@@ -1,0 +1,27 @@
+.vs/
+.vscode/
+.idea/
+.claude/
+bin/
+obj/
+*.user
+*.suo
+
+*.db
+*.db-shm
+*.db-wal
+
+# pliki wgrane przez użytkowników i zbudowany frontend
+Backend/App_Data/
+Backend/Pliki/
+Backend/wwwroot/
+
+node_modules/
+Frontend/dist/
+.env
+.env.local
+appsettings.*.local.json
+sekrety.json
+
+# gotowa paczka do wgrania na serwer
+Publikacja/
